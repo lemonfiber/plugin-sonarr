@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "sonarr"
 name        = "Sonarr"
-version     = "0.19.1"
+version     = "0.19.2"
 description = "Watches for new episodes and fetches them"
 without_it  = "Find and download episodes yourself"
 upstream    = "https://github.com/Sonarr/Sonarr"
